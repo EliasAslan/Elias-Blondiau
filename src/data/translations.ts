@@ -3,14 +3,14 @@ export const translations = {
     nav: {
       home: 'Home',
       projects: 'Projects',
-      about: 'Beyond Code',
+      about: 'About',
       changeLanguage: 'Switch language',
       main: 'Main navigation',
     },
     meta: {
       home: 'Elias Blondiau | Portfolio',
       projects: 'Projects | Elias Blondiau',
-      about: 'Beyond Code | Elias Blondiau',
+      about: 'About | Elias Blondiau',
       notFound: 'Page not found | Elias Blondiau',
       projectSuffix:
         'a project by Elias Blondiau, an Informatiker EFZ apprentice in platform development',
@@ -55,7 +55,7 @@ export const translations = {
       featuredSubtitle: 'A closer look at two projects.',
       allProjects: 'Explore all projects',
       allProjectsNote: 'Project pages include the current status, my contribution and relevant links.',
-      beyondTitle: 'Beyond Code',
+      beyondTitle: 'Outside IT',
       beyondBody:
         'Calisthenics, scouting and small projects outside school.',
       beyondCta: 'More about me',
@@ -254,7 +254,7 @@ export const translations = {
             'Passkey login, offline support, self-hosting with Docker.',
           ],
           mine: [
-            'The BEN.SUSTAIN brand concept and single-person direction.',
+            'The BEN.SUSTAIN name and the direction of my adaptation.',
             'I have started adapting it for my own use. I still need to list the exact changes here.',
           ],
           challenges: [
@@ -311,7 +311,7 @@ export const translations = {
       ],
     },
     about: {
-      title: 'Beyond Code',
+      title: 'About',
       intro1:
         'I’m completing an Informatiker EFZ apprenticeship in platform development. This page covers my education and a few interests outside IT.',
       intro2:
@@ -398,14 +398,14 @@ export const translations = {
     nav: {
       home: 'Start',
       projects: 'Projekte',
-      about: 'Abseits vom Code',
+      about: 'Über mich',
       changeLanguage: 'Sprache wechseln',
       main: 'Hauptnavigation',
     },
     meta: {
       home: 'Elias Blondiau | Portfolio',
       projects: 'Projekte | Elias Blondiau',
-      about: 'Abseits vom Code | Elias Blondiau',
+      about: 'Über mich | Elias Blondiau',
       notFound: 'Seite nicht gefunden | Elias Blondiau',
       projectSuffix:
         'ein Projekt von Elias Blondiau, Informatiker EFZ in Ausbildung',
@@ -451,7 +451,7 @@ export const translations = {
         'Ausgewählte Projekte aus Webentwicklung, Lernorganisation und Fitness.',
       allProjects: 'Alle Projekte entdecken',
       allProjectsNote: 'Auf den Projektseiten stehen Status, mein Beitrag und weiterführende Links.',
-      beyondTitle: 'Abseits vom Code',
+      beyondTitle: 'Neben der Informatik',
       beyondBody:
         'Calisthenics, Pfadi und kleine Projekte neben der Schule.',
       beyondCta: 'Mehr über mich',
@@ -634,13 +634,13 @@ export const translations = {
         ben: {
           tagline: 'Anpassung des Open-Source-Projekts openGym.',
           why: [
-            'Ich wollte einen Fitness-Tracker, den eine Person im eigenen Tempo nutzen kann. Statt bei null anzufangen, habe ich openGym geforkt, einen selbst-hostbaren Open-Source-Tracker für Kraft- und Körpergewichtstraining, und passe ihn zu BEN.SUSTAIN an.',
-            'Der Name BEN.SUSTAIN und die Richtung stammen von mir: „One person. One pace. Keep going.“ Die App basiert auf dem Open-Source-Projekt einer anderen Person.',
+            'Als Grundlage verwende ich openGym, einen selbst-hostbaren Open-Source-Tracker für Kraft- und Körpergewichtstraining. Ich passe das Projekt für BEN.SUSTAIN an.',
+            'BEN.SUSTAIN basiert auf einem bestehenden Open-Source-Projekt. Das Original und meine Änderungen werden getrennt dokumentiert.',
           ],
           decisions: [
             'openGym als Basis gewählt, weil es die schwierigen Teile schon löst: Routinen, geführte Workouts, Progressionslogik, Offline-Nutzung.',
             'Ich habe den Fork öffentlich gelassen, damit klar ist, woher das Projekt stammt.',
-            'BEN.SUSTAIN soll einfacher und persönlicher sein.',
+            'Ziel ist es, Teile der Oberfläche für meine eigene Nutzung zu vereinfachen.',
           ],
           inherited: [
             'Routinenplanung über eine grosse Übungsbibliothek mit animierten Demos, durchsuchbar nach Muskel.',
@@ -650,7 +650,7 @@ export const translations = {
             'Passkey-Login, Offline-Unterstützung, Self-Hosting mit Docker.',
           ],
           mine: [
-            'Das BEN.SUSTAIN-Markenkonzept und die Einzelpersonen-Ausrichtung.',
+            'Der Name BEN.SUSTAIN und die Ausrichtung meiner Anpassung.',
             'Ich passe das Projekt für meinen eigenen Gebrauch an. Die genauen Änderungen muss ich hier noch auflisten.',
           ],
           challenges: [
@@ -707,7 +707,7 @@ export const translations = {
       ],
     },
     about: {
-      title: 'Abseits vom Code',
+      title: 'Über mich',
       intro1:
         'Ich mache eine Lehre als Informatiker EFZ in Plattformentwicklung. Auf dieser Seite geht es um meine Ausbildung und einige Interessen ausserhalb der Informatik.',
       intro2:
