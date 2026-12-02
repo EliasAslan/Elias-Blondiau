@@ -250,7 +250,6 @@ export function MediaSlot({
   body: string;
   frameClass?: string;
 }) {
-  const { t } = useLanguage();
   const [missing, setMissing] = useState(true);
   useEffect(() => {
     if (!file) {
