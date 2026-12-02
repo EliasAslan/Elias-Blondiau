@@ -239,15 +239,11 @@ export function MediaSlot({
   file,
   alt,
   ratio,
-  label,
-  body,
   frameClass,
 }: {
   file: string;
   alt: string;
   ratio: string;
-  label: string;
-  body: string;
   frameClass?: string;
 }) {
   const [missing, setMissing] = useState(true);
