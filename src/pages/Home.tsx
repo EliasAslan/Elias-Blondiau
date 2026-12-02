@@ -2,8 +2,7 @@ import { useState, type KeyboardEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { EDUCATION_LINKS, FEATURED_SLUGS } from '../data/site';
 import { useLanguage } from '../i18n/LanguageContext';
-import { ContactLinks, MediaSlot, ProjectCard } from '../components/layout';
-import { PHOTOS } from '../data/media';
+import { ContactLinks, ProjectCard } from '../components/layout';
 
 function Education() {
   const { t } = useLanguage();
@@ -168,7 +167,7 @@ export default function Home() {
       <SkillsSnapshot />
 
       <section className="beyond" aria-labelledby="beyond-h">
-        <div className="wrap beyond-grid">
+        <div className="wrap">
           <div>
             <h2 id="beyond-h">{t.home.beyondTitle}</h2>
             <p>{t.home.beyondBody}</p>
@@ -178,14 +177,6 @@ export default function Home() {
               </Link>
             </p>
           </div>
-          <MediaSlot
-            file={PHOTOS.beyond.file}
-            alt={t.home.beyondPhotoAlt}
-            ratio={PHOTOS.beyond.ratio}
-            label={t.home.beyondPhotoLabel}
-            body={t.home.beyondPhotoBody}
-            frameClass="photo"
-          />
         </div>
       </section>
 
