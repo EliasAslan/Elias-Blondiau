@@ -353,7 +353,7 @@ export const translations = {
     },
     eggs: {
       console: [
-        'Portfolio of Elias Blondiau.'
+        'Portfolio of Elias Blondiau.',
         'Type “sustain” anywhere on the page to open a hidden page.',
         'A small collection of details hidden around the site.',
       ],
@@ -760,7 +760,7 @@ export const translations = {
       fourthTitle: 'Zusätzliche Notiz',
       fourthBody:
         'Du hast alle drei Skill-Bereiche geöffnet.',
-      fourthHint: 'Mit „sustain“ lässt sich eine weitere Seite öffnen.'
+      fourthHint: 'Mit „sustain“ lässt sich eine weitere Seite öffnen.',
       footerButton: 'Nächste Fussnote anzeigen',
       notFoundTitle: 'Seite nicht gefunden',
       notFoundBody: 'Die angeforderte Seite existiert nicht oder wurde verschoben.',
