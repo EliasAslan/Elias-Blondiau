@@ -353,7 +353,7 @@ export const translations = {
     },
     eggs: {
       console: [
-        'Portfolio von Elias Blondiau.',
+        'Portfolio of Elias Blondiau.'
         'Type “sustain” anywhere on the page to open a hidden page.',
         'A small collection of details hidden around the site.',
       ],
@@ -759,15 +759,15 @@ export const translations = {
       paletteNone: 'Nichts gefunden. Über die Startseite kommst du immer zurück.',
       fourthTitle: 'Zusätzliche Notiz',
       fourthBody:
-        'Schon auf Maximum. Kein Zertifikat, nur Übung.',
-      fourthHint: 'Sie kennt ein Geheimnis: Tippe irgendwo „sustain“.',
+        'Du hast alle drei Skill-Bereiche geöffnet.',
+      fourthHint: 'Mit „sustain“ lässt sich eine weitere Seite öffnen.'
       footerButton: 'Nächste Fussnote anzeigen',
-      notFoundTitle: 'Tja. Das ist jetzt etwas unangenehm.',
-      notFoundBody: 'Diese Seite ist umgezogen, verschwunden oder macht gerade Ruhetag.',
+      notFoundTitle: 'Seite nicht gefunden',
+      notFoundBody: 'Die angeforderte Seite existiert nicht oder wurde verschoben.',
       notFoundAside: 'Über die Links unten kannst du weiter navigieren.',
       footerNotes: [
         'Dieses Portfolio wird aktualisiert, wenn sich Projekte ändern.',
-        'Keine Cookies und keine Tracker. Einfach eine Website.',
+        'Erstellt mit React und Vite.',
         'Die Projektseiten beschreiben den aktuellen Stand und bekannte Einschränkungen.',
       ],
       footerRestBefore: 'Ein kleiner Link zu',
@@ -776,15 +776,15 @@ export const translations = {
       restEyebrow: 'Versteckte Seite',
       restTitle: 'Ein kleiner Umweg',
       restIntro:
-        'Auch ein Portfolio braucht mal Pause. Keine Sätze und keine PRs, nur eine kurze Einheit:',
+        'Diese Seite ist ein kleines Extra. Die Checkliste ist eine einfache Interaktion und gehört nicht zum Projektinhalt.',
       restPlan: [
         'Projektseite öffnen',
-        '1 × langsames Lesen der Über-mich-Seite',
+        'Die Über-mich-Seite lesen',
         'Die Projektlinks prüfen',
-        '0 ausgelassene Leg Days. Hier gibt es keine Beine.',
+        'Zur Startseite zurückkehren',
       ],
       restBack: 'Zur Startseite',
-      restSession: 'Heutige Einheit. Einfach abhaken.',
+      restSession: 'Eine kurze Checkliste',
       restDone: 'Einheit geschafft. Erholung: 100 %.',
       notFoundAt: 'Keine Seite unter dieser Adresse:',
     },
