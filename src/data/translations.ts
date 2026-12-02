@@ -135,7 +135,7 @@ export const translations = {
             'I chose the look and layout, including the “Gipfelpause” homepage and the page structure.',
             'I gave each age group its own section so parents and kids can find the right information.',
             'Made the key details easy to find: meeting place (Pfadilokal, Rue Saint-Georges 19, Sierre), Saturday hours, calendar and contact.',
-            'I used AI tools while coding, then checked and corrected the result against the design.',
+            'I used AI coding tools during implementation and reviewed the result against the intended design.',
           ],
           features: [
             'Homepage with links to the age groups, Instagram and key pages.',
@@ -168,8 +168,8 @@ export const translations = {
           ],
           decisions: [
             'I started with my own workouts and built around what I needed during a session.',
-            'I decided how it should look and work, then used AI tools to help with the code.',
-            'I tested each version during my own training and fixed what got in the way.',
+            'I defined the interface and behaviour, and used AI coding tools during implementation.',
+            'I test changes during my own workouts and adjust features that do not work well in practice.',
           ],
           features: [
             'The demo opens as FORM: Calisthenics Training.',
@@ -177,7 +177,7 @@ export const translations = {
             'I have not documented every screen yet, so I have kept the feature list short.',
           ],
           challenges: [
-            'It was easy to keep adding ideas. I had to focus on what I would actually use.',
+            'The main challenge was prioritising features and keeping the workout flow practical.',
             'Using the app during workouts helped me spot problems I would not have noticed otherwise.',
           ],
           limits: [
@@ -236,15 +236,15 @@ export const translations = {
           techCommands: ['npm start', 'http://localhost:8080'],
         },
         ben: {
-          tagline: 'One person. One pace. Keep going.',
+          tagline: 'An adaptation of the open-source project openGym.',
           why: [
-            'I wanted a fitness tracker for one person. I started with openGym, an open-source gym and bodyweight tracker, and began adapting it for BEN.SUSTAIN.',
-            'I came up with the BEN.SUSTAIN name and its direction: “One person. One pace. Keep going.” The app is based on someone else’s open-source project.',
+            'I started with openGym, an open-source gym and bodyweight tracker, and began adapting it for BEN.SUSTAIN.',
+            'BEN.SUSTAIN is based on an existing open-source project. The original project and my changes are documented separately below.',
           ],
           decisions: [
             'I chose openGym because it already has routines, guided workouts, progression features and offline support.',
             'I kept the fork public on GitHub so it is clear where the project came from.',
-            'I want BEN.SUSTAIN to feel simpler and more personal.',
+            'The aim is to simplify parts of the interface for my own use.',
           ],
           inherited: [
             'Routine planning over a large exercise library with animated demos, searchable by muscle.',
@@ -632,7 +632,7 @@ export const translations = {
           techCommands: ['npm start', 'http://localhost:8080'],
         },
         ben: {
-          tagline: 'One person. One pace. Keep going.',
+          tagline: 'Anpassung des Open-Source-Projekts openGym.',
           why: [
             'Ich wollte einen Fitness-Tracker, den eine Person im eigenen Tempo nutzen kann. Statt bei null anzufangen, habe ich openGym geforkt, einen selbst-hostbaren Open-Source-Tracker für Kraft- und Körpergewichtstraining, und passe ihn zu BEN.SUSTAIN an.',
             'Der Name BEN.SUSTAIN und die Richtung stammen von mir: „One person. One pace. Keep going.“ Die App basiert auf dem Open-Source-Projekt einer anderen Person.',
@@ -700,7 +700,7 @@ export const translations = {
       strengths: [
         'Projektanforderungen in kleinere Aufgaben aufteilen.',
         'Funktionen testen und Fehler untersuchen.',
-        'Code-Änderungen prüfen und verifizieren.',
+        'KI-Coding-Tools bei der Umsetzung nutzen und Änderungen anschliessend prüfen und testen.',
         'Arbeit in einzelne Phasen aufteilen und umsetzen.',
         'Bestehenden Code anpassen.',
         'Projekte deployen und Build-Fehler beheben.',
