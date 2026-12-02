@@ -18,7 +18,6 @@ import ProjectDetail from './pages/ProjectDetail';
 import Projects from './pages/Projects';
 import RestDay from './pages/RestDay';
 import SiteNotes from './pages/SiteNotes';
-import SiteNotes from './pages/SiteNotes';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -125,9 +124,6 @@ function RouteMeta() {
     } else if (pathname === '/site-notes') {
       document.title = lang === 'de' ? 'Website-Notizen | Elias Blondiau' : 'Site notes | Elias Blondiau';
       setMetaDescription(lang === 'de' ? 'Hinweise zu den versteckten Interaktionen im Portfolio.' : 'A guide to the hidden interactions in this portfolio.');
-    } else if (pathname === '/site-notes') {
-      document.title = lang === 'de' ? 'Website-Notizen | Elias Blondiau' : 'Site notes | Elias Blondiau';
-      setMetaDescription(lang === 'de' ? 'Hinweise zu den versteckten Interaktionen im Portfolio.' : 'A guide to the hidden interactions in this portfolio.');
     } else if (pathname === '/rest-day') {
       document.title = `${t.eggs.restTitle} | Elias Blondiau`;
       setMetaDescription(t.eggs.restIntro);
@@ -162,7 +158,6 @@ function Shell() {
           />
           <Route path="/about" element={<About />} />
           <Route path="/rest-day" element={<RestDay />} />
-          <Route path="/site-notes" element={<SiteNotes />} />
           <Route path="/site-notes" element={<SiteNotes />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
