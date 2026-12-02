@@ -218,8 +218,6 @@ export default function ProjectDetail() {
                 file={SHOTS[slug][i]?.file ?? ''}
                 alt={shot}
                 ratio={SHOTS[slug][i]?.ratio ?? '16 / 9'}
-                label={t.detail.shotPlaceholder}
-                body={shot}
               />
             ))}
           </div>

@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export default function RestDay() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const [done, setDone] = useState<boolean[]>(() =>
     t.eggs.restPlan.map(() => false),
   );
@@ -50,6 +50,9 @@ export default function RestDay() {
             )}
           </div>
           <p className="hero-links">
+            <Link className="btn" to="/site-notes">
+              {lang === 'de' ? 'Hinweise zu den Extras' : 'About the hidden details'}
+            </Link>
             <Link className="btn primary" to="/">
               {t.eggs.restBack}
             </Link>
