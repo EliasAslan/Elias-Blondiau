@@ -304,7 +304,7 @@ export const translations = {
       strengths: [
         'Breaking project requirements into smaller tasks.',
         'Testing features and investigating bugs.',
-        'Reviewing and verifying code changes.',
+        'Using AI coding tools, then reviewing and testing their output.',
         'Planning and implementing work in stages.',
         'Making changes to existing code.',
         'Deploying projects and resolving build errors.',
