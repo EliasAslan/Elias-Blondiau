@@ -53,9 +53,6 @@ export default function RestDay() {
             <Link className="btn" to="/site-notes">
               {lang === 'de' ? 'Hinweise zu den Extras' : 'About the hidden details'}
             </Link>
-            <Link className="btn" to="/site-notes">
-              {lang === 'de' ? 'Hinweise zu den Extras' : 'About the hidden details'}
-            </Link>
             <Link className="btn primary" to="/">
               {t.eggs.restBack}
             </Link>
