@@ -274,17 +274,7 @@ export function MediaSlot({
       img.onerror = null;
     };
   }, [file]);
-  if (missing) {
-    return (
-      <div className={`shot${frameClass ? ` ${frameClass}` : ''}`} role="note">
-        <p className="placeholder-title">{label}</p>
-        <p>{body}</p>
-        <p className="muted shot-file">
-          {t.media.expected} <code className="code-chip">{file}</code>
-        </p>
-      </div>
-    );
-  }
+  if (missing) return null;
   const { width, height } = ratioDimensions(ratio);
   return (
     <img
