@@ -29,7 +29,7 @@ export const translations = {
     skip: 'Skip to content',
     hero: {
       line1: 'Elias Blondiau',
-      line2: 'IT apprentice · Platform development',
+      line2: 'IT apprentice',
       copy1:
         'I’m an Informatiker EFZ apprentice specialising in platform development. This portfolio documents selected projects, what I contributed and the tools I’m currently learning.',
       copy2:
@@ -424,7 +424,7 @@ export const translations = {
     skip: 'Zum Inhalt springen',
     hero: {
       line1: 'Elias Blondiau',
-      line2: 'Informatiker EFZ · Plattformentwicklung',
+      line2: 'Informatiker EFZ',
       copy1:
         'Ich mache eine Lehre als Informatiker EFZ in Plattformentwicklung. Dieses Portfolio zeigt ausgewählte Projekte, meinen Beitrag dazu und Technologien, mit denen ich mich aktuell beschäftige.',
       copy2:
